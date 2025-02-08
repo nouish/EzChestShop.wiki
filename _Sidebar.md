@@ -13,3 +13,9 @@
 ### Developer's Guide
 
 * [[Developers Guide]]
+
+### External Resources
+* [Discord](https://discord.gg/invite/gjV6BgKxFV)
+* [Download](https://github.com/nouish/EzChestShop/releases/latest)
+* [GitHub](https://github.com/nouish/EzChestShop)
+* [User Metrics](https://bstats.org/plugin/bukkit/EzChestShopReborn/23732)
