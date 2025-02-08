@@ -4,6 +4,9 @@
 
 * [[Commands]]
 * [[Configuration]]
+  * [[Language|Configuration#language]]
+  * [[Database|Configuration#database]]
+  * [[Options|Configuration#options]]
 * [[Integrations]]
   * [[CoreProtect|Integrations#coreprotect]]
   * [[WorldGuard|Integrations#worldguard]]

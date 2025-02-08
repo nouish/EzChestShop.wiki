@@ -17,3 +17,21 @@ With the requirements in place, use the following command to build EzChestShopRe
 ```bash
 mvn clean package
 ```
+
+## Contributing
+
+Feel free to submit pull requests :)
+
+Please try to keep individual PRs as short and readable as possible. Open multiple PRs if necessary to avoid bundling unrelated changes.
+
+Changes should follow the same coding style as the existing project. The use of `var` is acceptable, but should not be used if the type is not obvious.
+
+> [!TIP]
+> Join us on Discord and discuss changes before you spend a lot of time making a PR that might not be wanted.
+
+> [!NOTE]
+> At present, the plugin is being stripped of features that very few servers use, in order to make it easier to maintain over time.
+> 
+> There are plans to completely replace the EzChestShopReborn plugin with a new and reimagined plugin in the future under a different name. This will separate us from the legacy EzChestShop plugin completely, and will no longer depend on Minecraft internals to function.
+> 
+> There is no ETA on when this will happen.
