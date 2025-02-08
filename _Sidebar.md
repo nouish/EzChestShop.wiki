@@ -1,12 +1,13 @@
-# Commands
+## Table of Contents
 
 ### User Guide
 
 * [[Commands]]
 * [[Configuration]]
 * [[Integrations]]
-  * [[Integrations|CoreProtect]]
-  * [[Integrations|WorldGuard]]
+  * [[CoreProtect|Integrations#coreprotect]]
+  * [[WorldGuard|Integrations#worldguard]]
+  * [[Towny|Integrations#towny]]
 * [[Permissions]]
 
 ### Developer's Guide
