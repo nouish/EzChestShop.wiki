@@ -1,6 +1,3 @@
-> [!CAUTION]
-> This wiki is work in progress, and does not contain significant documentation yet.
-
 # Welcome to the [EzChestShopReborn](https://github.com/nouish/EzChestShop) Wiki!
 
 This fork continues the original [EzChestShop plugin](https://github.com/ItzAmirreza/EzChestShop) for Minecraft 1.21 and later versions.
