@@ -55,8 +55,8 @@ Note that extra configuration is required for MySQL to connect to the remote ser
 > The MySQL implementation is **not** recommended, because it has known issues that we currently have no plans to fix.
 
 The two supported database engines are:
-* SQLite (local)
-* MySQL (remote)
+* `SQLite` (local)
+* `MySQL` (remote)
 
 ## Options
 
