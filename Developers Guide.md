@@ -1,5 +1,9 @@
 # Developer's Guide
 
+This plugin uses internal Minecraft code ("NMS"), and is not very beginner-friendly.
+
+Some prior experience with Java development is necessary to proceed to build this plugin, though you should be able to do so by [following the steps performed by GitHub Actions](https://github.com/nouish/EzChestShop/blob/main/.github/workflows/main.yml).
+
 ## Requirements
 
 * Java 21 or later
@@ -20,14 +24,14 @@ mvn clean package
 
 ## Contributing
 
+> [!TIP]
+> Join us on Discord and discuss changes before you spend a lot of time making a PR that might not be wanted.
+
 Feel free to submit pull requests :)
 
 Please try to keep individual PRs as short and readable as possible. Open multiple PRs if necessary to avoid bundling unrelated changes.
 
 Changes should follow the same coding style as the existing project. The use of `var` is acceptable, but should not be used if the type is not obvious.
-
-> [!TIP]
-> Join us on Discord and discuss changes before you spend a lot of time making a PR that might not be wanted.
 
 > [!NOTE]
 > At present, the plugin is being stripped of features that very few servers use, in order to make it easier to maintain over time.
