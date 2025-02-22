@@ -2,6 +2,20 @@
 
 Integrated plugins are those that EzChestShopReborn is aware of and can work together with.
 
+## [Vault](https://www.spigotmc.org/resources/vault.34315/)
+
+> [!IMPORTANT]
+> Vault and a Vault-compatible economy provider is required* to use EzChestShopReborn.
+> 
+> <sub><sup>\* In versions 1.8.x and earlier a fallback XP-based economy is used if no suitable economy provider is present. This is deprecated, and will be removed in version 1.9.x.</sub></sup>
+
+Vault is a popular API for Minecraft economies, and provides methods to let plugins share a common economy.
+
+It is _not_ an economy plugin, so you must choose a provider if you don't already have one.
+
+Popular options include [EssentialsX](https://github.com/EssentialsX/Essentials).
+
+
 ## [CoreProtect](https://github.com/PlayPro/CoreProtect)
 
 When the integration is active, all transactions will be forwarded to CoreProtect.

@@ -8,6 +8,7 @@
   * [[Database|Configuration#database]]
   * [[Options|Configuration#options]]
 * [[Integrations]]
+  * [[Vault|Integrations#vault]]
   * [[CoreProtect|Integrations#coreprotect]]
   * [[WorldGuard|Integrations#worldguard]]
   * [[Towny|Integrations#towny]]
