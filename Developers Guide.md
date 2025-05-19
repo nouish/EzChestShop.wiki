@@ -1,15 +1,10 @@
 # Developer's Guide
 
-This plugin uses internal Minecraft code ("NMS"), and is not very beginner-friendly.
-
-Some prior experience with Java development is necessary to proceed to build this plugin, though you should be able to do so by [following the steps performed by GitHub Actions](https://github.com/nouish/EzChestShop/blob/main/.github/workflows/main.yml).
+This plugin uses internal Minecraft code ("NMS").
 
 ## Requirements
 
 * Java 21 or later
-* Apache Maven
-* Spigot builds from BuildTools for the versions supported in the EzChestShopReborn version you are attempting to build.
-
 
 ## Build with Maven
 
@@ -19,7 +14,7 @@ Some prior experience with Java development is necessary to proceed to build thi
 With the requirements in place, use the following command to build EzChestShopReborn:
 
 ```bash
-mvn clean package
+./gradlew clean build
 ```
 
 ## Contributing
