@@ -6,7 +6,7 @@ This plugin uses internal Minecraft code ("NMS").
 
 * Java 21 or later
 
-## Build with Maven
+## Build with Gradle
 
 > [!TIP]
 > Check out the GitHub Actions [workflow config](https://github.com/nouish/EzChestShop/blob/main/.github/workflows/main.yml) for a functional example of setting up and building the plugin :)
