@@ -3,8 +3,8 @@
 This fork continues the original [EzChestShop plugin](https://github.com/ItzAmirreza/EzChestShop) for Minecraft 1.21 and later versions.
 
 > [!WARNING]
-> This plugin is exclusive to [Paper](https://papermc.io) and forks of Paper, such as Pufferfish and Purpur.
+> This plugin is exclusive to [Paper](https://papermc.io). Some forks of Paper are known to be incompatible; [[Compatibility]].
 > 
-> It will **not** run on the SpigotMC platform.
+> This plugin will **not** work on the SpigotMC servers.
 
 Download the latest release by [following this link](https://github.com/nouish/EzChestShop/releases/latest).

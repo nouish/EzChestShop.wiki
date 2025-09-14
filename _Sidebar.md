@@ -2,6 +2,7 @@
 
 ### User Guide
 
+* [[Compatibility]]
 * [[Commands]]
 * [[Configuration]]
   * [[Language|Configuration#language]]
