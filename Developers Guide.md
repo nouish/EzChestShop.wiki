@@ -5,6 +5,7 @@ This plugin uses internal Minecraft code ("NMS").
 ## Requirements
 
 * Java 21 or later
+* Gradle 8.14.2 or later
 
 ## Build with Gradle
 
@@ -14,7 +15,7 @@ This plugin uses internal Minecraft code ("NMS").
 With the requirements in place, use the following command to build EzChestShopReborn:
 
 ```bash
-./gradlew clean build
+gradle clean build
 ```
 
 ## Contributing
