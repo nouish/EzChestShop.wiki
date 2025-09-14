@@ -1,4 +1,4 @@
-# Developer's Guide
+# 💻 Developer's Guide
 
 This plugin uses internal Minecraft code ("NMS").
 

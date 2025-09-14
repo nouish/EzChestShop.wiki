@@ -1,4 +1,4 @@
-# Permissions
+# 🔒 Permissions
 
 This is a list of permission nodes that may be used to limit features to a specific player or groups of players.
 

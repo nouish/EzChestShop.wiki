@@ -1,4 +1,4 @@
-# Integrations
+# 🔧 Integrations
 
 Integrated plugins are those that EzChestShopReborn is aware of and can work together with.
 

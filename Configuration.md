@@ -1,4 +1,4 @@
-# Configuration
+# ⚙️ Configuration
 
 ## Locating the config file
 
