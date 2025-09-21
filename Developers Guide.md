@@ -5,7 +5,7 @@ This plugin uses internal Minecraft code ("NMS").
 ## Requirements
 
 * Java 21 or later
-* Gradle 8.14.2 or later
+* Gradle 9.1.0 or later
 
 ## Build with Gradle
 
