@@ -13,6 +13,6 @@ We've observed that allowing the plugin to run on unsupported platforms—even w
 
 Description|Comment
 --|--
-Leaf|Unstable and unreliable. Known compatibility issues with the plugin.
+Leaf|Unsupported
 Any Forge hybrids|Unreliable
 Any Fabric hybrids|Unreliable
