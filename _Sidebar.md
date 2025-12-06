@@ -2,6 +2,7 @@
 
 ### User Guide
 
+* [[Migrating from EzChestShop|Migrating]]
 * [[Compatibility]]
 * [[Commands]]
 * [[Configuration]]
